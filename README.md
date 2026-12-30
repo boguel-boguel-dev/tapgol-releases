@@ -1,1 +1,1 @@
-# gossip-tui-releases
+# tapgol-releases
